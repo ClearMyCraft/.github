@@ -1,0 +1,35 @@
+name: 🚀 Sibling platform proposal (Windows / Linux / Android / iPhone / Android TV)
+description: Propose architecture, scanner modules, or volunteer as a founding contributor for an upcoming Clear My Craft OS edition.
+labels: [enhancement, help wanted]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Target platform
+      options:
+        - Clear My Windows / PC (Windows 11)
+        - Clear My Linux (Linux Desktop & CLI)
+        - Clear My Android
+        - Clear My iPhone (iOS)
+        - Clear My Android TV / Google TV
+    validations:
+      required: true
+  - type: input
+    id: stack
+    attributes:
+      label: Proposed native language & UI toolkit
+      placeholder: "e.g. Rust + WinUI/iced, Kotlin + Jetpack Compose, Swift 6 + SwiftUI"
+      validations:
+        required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Initial scanner modules & OS Trash / safety strategy
+      description: Outline how the engine will uphold the 5 Clear My Craft Safety Laws (100% offline, user-confirmed, Trash/Recycle Bin first, OS boundaries).
+    validations:
+      required: true
+  - type: textarea
+    id: background
+    attributes:
+      label: How you'd like to contribute
+      placeholder: "Core scanner engine, UI/Liquid Glass components, filesystem security review, packaging, testing, or docs."
