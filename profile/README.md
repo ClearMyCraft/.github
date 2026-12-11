@@ -19,12 +19,12 @@
 </p>
 
 <p>
-  <a href="https://clearmycraft.com"><b>clearmycraft.com</b></a> ·
-  <a href="https://github.com/ClearMyCraft/ClearMyMac"><b>ClearMyMac Repo</b></a> ·
-  <a href="https://github.com/ClearMyCraft/ClearMyMac/releases"><b>Download (.dmg)</b></a> ·
+  <a href="https://clearmycraft.com"><b>Website</b></a> ·
+  <a href="https://github.com/ClearMyCraft/ClearMyMac"><b>ClearMyMac</b></a> ·
+  <a href="https://github.com/ClearMyCraft/ClearMyMac/releases"><b>Releases (.dmg)</b></a> ·
   <a href="https://github.com/ClearMyCraft/ClearMyMac/blob/main/docs/ADDING_RULES.md"><b>5-Min Rule Guide</b></a> ·
-  <a href="https://clearmycraft.com/roadmap"><b>6-Platform Roadmap</b></a> ·
-  <a href="https://clearmycraft.com/brand"><b>Brand &amp; Press Kit</b></a> ·
+  <a href="https://clearmycraft.com/roadmap"><b>Roadmap</b></a> ·
+  <a href="https://clearmycraft.com/brand"><b>Brand Kit</b></a> ·
   <a href="https://github.com/ClearMyCraft/ClearMyMac/discussions"><b>Discussions</b></a>
 </p>
 
@@ -108,7 +108,7 @@ Every repository in `ClearMyCraft` enforces the same five engineering rules:
 2. **Trash First:** Move items to the native OS Trash / Recycle Bin rather than unlinking permanently whenever possible.
 3. **Respect OS Boundaries:** Stay strictly out of SIP, system-protected folders, keychains, SSH/GPG keys, credentials, and user documents.
 4. **Offline by Law:** Zero analytics, zero crash beacons, zero network permissions or calls during scanning and cleanup.
-5. **Tested Predicates &amp; Synthetic Demo Screenshots:** Every scanner rule ships with isolated unit tests, and screenshots use `--demo` only.
+5. **Tested Predicates &amp; Synthetic Demo Mode:** Every scanner rule ships with isolated unit tests, and repository screenshots are captured exclusively in synthetic `--demo` mode.
 
 ---
 
