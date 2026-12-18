@@ -1,26 +1,29 @@
 # Contributing to Clear My Craft
 
-Thank you for helping build capable, honest, privacy-first open-source system cleaners! Contributors from every country, background, and experience level are welcome.
+Thanks for helping build honest, privacy-first open-source cleaners! Bug reports, cleanup rules, translations, documentation improvements, and code pull requests are welcome from anyone.
 
-## Where to Start
+## Pick a Project
 
-- **macOS (`ClearMyMac`):** Check [`ClearMyCraft/ClearMyMac`](https://github.com/ClearMyCraft/ClearMyMac) and its repo-specific [`CONTRIBUTING.md`](https://github.com/ClearMyCraft/ClearMyMac/blob/main/CONTRIBUTING.md) and [`ROADMAP.md`](https://github.com/ClearMyCraft/ClearMyMac/blob/main/ROADMAP.md).
-- **Upcoming Platforms (`Clear My Windows / PC`, `Clear My Linux`, `Clear My Android`, `Clear My iPhone`, `Clear My Android TV`):** Read the platform specs at <https://clearmycraft.com/roadmap> and start or join an architecture thread in [GitHub Discussions](https://github.com/ClearMyCraft/ClearMyMac/discussions).
+Each app has its own build instructions and local contributor guide:
 
-## Five Unbreakable Cleanup Safety Laws
+- [**ClearMyMac**](https://github.com/ClearMyCraft/ClearMyMac) (macOS · Swift 6) — [`CONTRIBUTING.md`](https://github.com/ClearMyCraft/ClearMyMac/blob/main/CONTRIBUTING.md)
+- [**ClearMyWindows**](https://github.com/ClearMyCraft/ClearMyWindows) (Windows · .NET 8 / WPF) — [`CONTRIBUTING.md`](https://github.com/ClearMyCraft/ClearMyWindows/blob/main/CONTRIBUTING.md)
+- [**ClearMyiPhone**](https://github.com/ClearMyCraft/ClearMyiPhone) (iOS · Swift 6) — [`CONTRIBUTING.md`](https://github.com/ClearMyCraft/ClearMyiPhone/blob/main/CONTRIBUTING.md)
+- [**ClearMyAndroid**](https://github.com/ClearMyCraft/ClearMyAndroid) (Android · Kotlin / Compose) — [`CONTRIBUTING.md`](https://github.com/ClearMyCraft/ClearMyAndroid/blob/main/CONTRIBUTING.md)
 
-System cleaners operate on people's real disks. Every pull request across every Clear My Craft repository must uphold these five rules:
+Interested in upcoming **Linux** or **Android TV** editions? Check the [roadmap](https://clearmycraft.com/roadmap) and join [GitHub Discussions](https://github.com/ClearMyCraft/ClearMyMac/discussions).
 
-1. **Never delete without explicit user confirmation.** Scanners only inspect and classify; cleanup happens only after the user reviews and confirms.
-2. **Trash / Recycle Bin first.** Move items to the native OS Trash / Recycle Bin rather than permanently unlinking whenever the platform supports it.
-3. **Never touch OS-protected or sensitive user data.** Stay strictly away from system integrity directories, keychains, browser passwords/cookies (unless explicitly requested inside a dedicated privacy tool with clear warnings), SSH/GPG keys, licenses, and personal documents.
-4. **100% local — zero telemetry.** Never add analytics SDKs, crash beacons, update trackers, or network calls during scans.
-5. **Unit-tested predicates & synthetic demo screenshots.** New scanner rules must include unit tests, and UI screenshots must be taken exclusively in synthetic `--demo` mode — never exposing personal filenames or paths.
+## Five Safety Rules
 
-## Brand & Visual Identity
+Every Clear My Craft app touches real user files. Every pull request must follow these five rules:
 
-Our official transparent RGBA brand assets and device-frame scaling guidelines are documented at <https://clearmycraft.com/brand>.
+1. **Always ask first.** Scanners only inspect and explain. Nothing is deleted until the user reviews and confirms it.
+2. **Keep removals recoverable.** Move files to the OS Trash, Recycle Bin, Recently Deleted, or local quarantine first whenever the platform supports it.
+3. **Never touch sensitive or system data.** Stay out of OS system folders, keychains, SSH/GPG keys, passwords, licenses, and personal documents.
+4. **Stay offline by default.** Never add analytics, telemetry, crash beacons, or background network calls. Any optional network feature (such as an opt-in app update checker) must be off by default and clearly labeled.
+5. **Test safely.** Include unit tests for new rules, and capture any committed UI screenshots in synthetic `--demo` mode so no personal filenames ever appear in the repo.
 
-## License
+## Code of Conduct & License
 
-Unless stated otherwise in a specific repository, Clear My Craft software is licensed under the **GNU General Public License v3.0 or later (`GPL-3.0-or-later`)**. By submitting a contribution, you agree to license your work under the repository's open-source license.
+- Please follow our [Code of Conduct](CODE_OF_CONDUCT.md).
+- All Clear My Craft apps are licensed under **GPL-3.0-or-later**. By submitting a pull request, you agree to license your contribution under the same terms.

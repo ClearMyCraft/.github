@@ -1,19 +1,26 @@
 # Security Policy
 
-Clear My Craft utilities inspect and clean local filesystems, so user safety and data integrity are our highest priorities.
+Clear My Craft apps work with files on real devices, so safety and privacy come first.
+
+## Supported Versions
+
+Only the latest release of each app receives security fixes.
 
 ## Reporting a Vulnerability
 
-**Please do not report security vulnerabilities in public GitHub issues.**
+**Please do not report security or file-safety vulnerabilities in public GitHub issues.**
 
-Instead, report vulnerabilities privately through GitHub's private vulnerability reporting on the affected repository:
+Report them privately using GitHub Security Advisories on the affected repository:
 
-- **ClearMyMac:** [Report a private security advisory](https://github.com/ClearMyCraft/ClearMyMac/security/advisories/new)
+- **ClearMyMac:** [Report a vulnerability](https://github.com/ClearMyCraft/ClearMyMac/security/advisories/new)
+- **ClearMyWindows:** [Report a vulnerability](https://github.com/ClearMyCraft/ClearMyWindows/security/advisories/new)
+- **ClearMyiPhone:** [Report a vulnerability](https://github.com/ClearMyCraft/ClearMyiPhone/security/advisories/new)
+- **ClearMyAndroid:** [Report a vulnerability](https://github.com/ClearMyCraft/ClearMyAndroid/security/advisories/new)
 
-Please include:
+### What to Include
 
-1. Affected product, version or commit SHA, and OS version
-2. Exact steps or proof-of-concept to reproduce
-3. Impact assessment (for example: unintended file targeting, symlink/TOCTOU path traversal, privilege boundary issue, or unintended network egress)
+- The app, version (or commit), and OS version
+- Clear steps to reproduce the issue
+- What could go wrong (for example: deleting unconfirmed files, following a symlink outside a cache folder, privilege escalation, or unexpected network access)
 
-We acknowledge reports within **7 days**, coordinate a fix and regression test privately, and credit reporters in release notes when desired.
+We aim to respond within **7 days**, prepare a fix and regression test privately, and credit you in the release notes if you'd like.
