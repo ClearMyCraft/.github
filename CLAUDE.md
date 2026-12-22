@@ -8,7 +8,7 @@ Public profile, community files and shared standards of [Clear My Craft](https:/
 - `profile/README.md`: the page at github.com/ClearMyCraft.
 - `CONTRIBUTING.md`, `SECURITY.md`, `SUPPORT.md`, `CODE_OF_CONDUCT.md`, `.github/`: defaults for every repository.
 - `assets/brand/`: copies of the logos. The masters are in [ClearMyCraftCom](https://github.com/ClearMyCraft/ClearMyCraftCom); replace both together.
-- `assets/banners/`: made by `scripts/banners.mjs`. Change the script, not the images.
+- `scripts/banners.mjs`: draws `assets/banners/` and the README banner of every app. Change the script, not the images.
 
 ## One way of working in every repository
 
