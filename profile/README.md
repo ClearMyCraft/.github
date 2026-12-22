@@ -20,31 +20,31 @@
 
 **Clear My Craft** makes free, open-source storage cleaners for Mac, Windows, iPhone, and Android.
 
-Every app is built around four simple promises:
+Every app makes the same four promises:
 
-- **100% local & private** — Everything runs on your device. No telemetry, no ads, and no surprise network calls.
-- **Nothing hidden** — You see exact file paths and a plain-English reason why each item is safe before anything is removed.
-- **Recoverable by default** — Cleaned files go to your Trash, Recycle Bin, Recently Deleted, or local quarantine first so you can undo mistakes.
-- **Native & lightweight** — Written in native Swift, .NET/WPF, and Kotlin/Compose with support for 6 languages.
+- **Private.** The work happens on your device. No telemetry, accounts or ads. The [privacy page](https://clearmycraft.com/privacy) lists the few times an app goes online.
+- **You decide.** You see each item, where it is and why it is listed, and nothing is removed until you confirm.
+- **Recoverable.** Removed files go to the Trash, the Recycle Bin or Recently Deleted first. The [safety standard](https://github.com/ClearMyCraft/.github/blob/main/SAFETY.md) has the details.
+- **Made for each system.** Swift on Mac and iPhone, .NET on Windows, Kotlin on Android, in six languages.
 
 ## Apps
 
 | | App | What it helps with | Platform | Download |
 | :---: | :--- | :--- | :--- | :--- |
-| <img src="https://raw.githubusercontent.com/ClearMyCraft/.github/main/assets/brand/clearmymac-logo-mark.png" width="28" height="28" alt="ClearMyMac"> | [**ClearMyMac**](https://github.com/ClearMyCraft/ClearMyMac) | System caches, dev & AI junk, app leftovers, disk map, photos & privacy | macOS 14+ | [Releases](https://github.com/ClearMyCraft/ClearMyMac/releases) |
-| <img src="https://raw.githubusercontent.com/ClearMyCraft/.github/main/assets/brand/clearmywindows-logo-mark.png" width="28" height="28" alt="ClearMyWindows"> | [**ClearMyWindows**](https://github.com/ClearMyCraft/ClearMyWindows) | Temp & gaming caches, AI & dev junk, reversible Windows 11 debloat, disk map & privacy | Windows 10/11 | [Releases](https://github.com/ClearMyCraft/ClearMyWindows/releases) |
-| <img src="https://raw.githubusercontent.com/ClearMyCraft/.github/main/assets/brand/clearmyiphone-logo-mark.png" width="28" height="28" alt="ClearMyiPhone"> | [**ClearMyiPhone**](https://github.com/ClearMyCraft/ClearMyiPhone) | Swipe photo cleanup, duplicate bursts, video/photo compression, System Data & privacy | iOS 17+ | [Releases](https://github.com/ClearMyCraft/ClearMyiPhone/releases) |
-| <img src="https://raw.githubusercontent.com/ClearMyCraft/.github/main/assets/brand/clearmyandroid-logo-mark.png" width="28" height="28" alt="ClearMyAndroid"> | [**ClearMyAndroid**](https://github.com/ClearMyCraft/ClearMyAndroid) | Orphaned files, scam push-notification shield, duplicate photos, disk map & zero internet permission | Android 8.0+ | [Releases](https://github.com/ClearMyCraft/ClearMyAndroid/releases) |
+| <img src="https://raw.githubusercontent.com/ClearMyCraft/.github/main/assets/brand/clearmymac-logo-mark.png" width="28" height="28" alt="ClearMyMac"> | [**ClearMyMac**](https://github.com/ClearMyCraft/ClearMyMac) | System Data explained, developer and AI tool leftovers, app uninstaller, disk map, photos | macOS 14+ | [Releases](https://github.com/ClearMyCraft/ClearMyMac/releases) |
+| <img src="https://raw.githubusercontent.com/ClearMyCraft/.github/main/assets/brand/clearmywindows-logo-mark.png" width="28" height="28" alt="ClearMyWindows"> | [**ClearMyWindows**](https://github.com/ClearMyCraft/ClearMyWindows) | Temp files and caches, leftovers of removed programs, Copilot and Recall off with one-click undo, disk map | Windows 10/11 | [Releases](https://github.com/ClearMyCraft/ClearMyWindows/releases) |
+| <img src="https://raw.githubusercontent.com/ClearMyCraft/.github/main/assets/brand/clearmyiphone-logo-mark.png" width="28" height="28" alt="ClearMyiPhone"> | [**ClearMyiPhone**](https://github.com/ClearMyCraft/ClearMyiPhone) | Similar and blurry photos, large videos, compression, calendar spam, duplicate contacts | iOS 17+ | [Releases](https://github.com/ClearMyCraft/ClearMyiPhone/releases) |
+| <img src="https://raw.githubusercontent.com/ClearMyCraft/.github/main/assets/brand/clearmyandroid-logo-mark.png" width="28" height="28" alt="ClearMyAndroid"> | [**ClearMyAndroid**](https://github.com/ClearMyCraft/ClearMyAndroid) | Duplicates, unused apps, leftovers of removed apps, scam notifications, no internet permission | Android 8.0+ | [Releases](https://github.com/ClearMyCraft/ClearMyAndroid/releases) |
 
 ### Planned
 
-- <img src="https://raw.githubusercontent.com/ClearMyCraft/.github/main/assets/brand/icon-linux.svg" width="18" height="18" align="absmiddle" alt="Linux"> **Clear My Linux** — Package, Flatpak/Snap, container, and `~/.cache` cleanup ([Roadmap](https://clearmycraft.com/roadmap#linux))
-- <img src="https://raw.githubusercontent.com/ClearMyCraft/.github/main/assets/brand/icon-android-tv.svg" width="18" height="18" align="absmiddle" alt="Android TV"> **Clear My Android TV** — Remote-friendly cleaner for tight Smart TV storage ([Roadmap](https://clearmycraft.com/roadmap#android-tv))
+- <img src="https://raw.githubusercontent.com/ClearMyCraft/.github/main/assets/brand/icon-linux.svg" width="18" height="18" align="absmiddle" alt="Linux"> **ClearMyLinux:** package, Flatpak, container and `~/.cache` cleanup ([Roadmap](https://clearmycraft.com/roadmap#linux))
+- <img src="https://raw.githubusercontent.com/ClearMyCraft/.github/main/assets/brand/icon-android-tv.svg" width="18" height="18" align="absmiddle" alt="Android TV"> **ClearMyAndroidTV:** storage help for TVs, made for the remote control ([Roadmap](https://clearmycraft.com/roadmap#android-tv))
 
 ## Get Involved
 
 - **Report a bug or suggest a cleanup rule:** Open an issue in the matching repository above.
-- **Contribute code, rules, or translations:** See each app's `CONTRIBUTING.md` or our [organization contributing guide](https://github.com/ClearMyCraft/.github/blob/main/CONTRIBUTING.md).
+- **Contribute code, rules or translations:** Start with the [contributing guide](https://github.com/ClearMyCraft/.github/blob/main/CONTRIBUTING.md).
 - **Questions & ideas:** Join [GitHub Discussions](https://github.com/ClearMyCraft/ClearMyMac/discussions).
 
 <sub>All Clear My Craft apps are free software licensed under <b>GPL-3.0-or-later</b> · <a href="https://clearmycraft.com">clearmycraft.com</a></sub>

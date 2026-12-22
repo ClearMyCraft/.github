@@ -21,6 +21,8 @@ Report them privately using GitHub Security Advisories on the affected repositor
 
 - The app, version (or commit), and OS version
 - Clear steps to reproduce the issue
-- What could go wrong (for example: deleting unconfirmed files, following a symlink outside a cache folder, privilege escalation, or unexpected network access)
+- What could go wrong (for example: removing a file nobody confirmed, following a link out of a cache folder, gaining extra rights, or an unexpected network connection)
+
+An app that removed something it should not have is always worth a report, even if you are not sure why. Please leave out private file names.
 
 We aim to respond within **7 days**, prepare a fix and regression test privately, and credit you in the release notes if you'd like.
