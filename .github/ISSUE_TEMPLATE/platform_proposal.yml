@@ -1,5 +1,5 @@
 name: Platform proposal
-description: Propose architecture or help build an upcoming Clear My Craft platform (Linux or Android TV).
+description: Propose architecture or help build a planned Clear My Craft app (Linux or Android TV).
 labels: [enhancement, help wanted]
 body:
   - type: dropdown
@@ -7,8 +7,8 @@ body:
     attributes:
       label: Target platform
       options:
-        - Clear My Linux (Desktop & CLI)
-        - Clear My Android TV / Google TV
+        - ClearMyLinux (desktop and command line)
+        - ClearMyAndroidTV (Android TV and Google TV)
         - Other
     validations:
       required: true
@@ -17,13 +17,13 @@ body:
     attributes:
       label: Proposed language & UI toolkit
       placeholder: "e.g. Rust + GTK4, Kotlin + Compose for TV"
-      validations:
-        required: true
+    validations:
+      required: true
   - type: textarea
     id: scope
     attributes:
       label: Initial cleanup modules & safety plan
-      description: Outline what the first version would clean and how it keeps removals offline, user-confirmed, and recoverable.
+      description: What would the first version clean, and how does it follow https://github.com/ClearMyCraft/.github/blob/main/SAFETY.md?
     validations:
       required: true
   - type: textarea
